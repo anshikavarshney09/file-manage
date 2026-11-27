@@ -1,5 +1,14 @@
+# Environment variables
 .env
+.env.*
+!.env.example
+
+# Dependencies
 node_modules/
+
+# Uploaded files
 uploads/
+
+# Editor files
 .vscode/
- .idea/
+.idea/
