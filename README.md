@@ -19,9 +19,11 @@ Cloud Storage: Cloudinary
 Other: Multer, Helmet, Dotenv, Render
 
 📸 Screenshots:
-1. Homepage: <img width="951" height="508" alt="image" src="https://github.com/user-attachments/assets/12cb6929-f4cc-44d4-8d39-19a32bc873cc" />
-2. Upload Popup : <img width="960" height="512" alt="image" src="https://github.com/user-attachments/assets/344f87d0-6d89-4ed2-81ca-189ae6dbe39b" />
-3. 3. Cloudinary Media Library: <img width="960" height="511" alt="image" src="https://github.com/user-attachments/assets/c9ffc141-db45-4254-958d-ae7ea9cd87d9" />
+1. Homepage with AI Integration : <img width="1731" height="1651" alt="image" src="https://github.com/user-attachments/assets/e2ba1b72-ed95-4db6-b76e-634dd4226beb" />
+2. Without AI Homepage: <img width="951" height="508" alt="image" src="https://github.com/user-attachments/assets/12cb6929-f4cc-44d4-8d39-19a32bc873cc" />
+3. Upload Popup : <img width="960" height="512" alt="image" src="https://github.com/user-attachments/assets/344f87d0-6d89-4ed2-81ca-189ae6dbe39b" />
+4. Cloudinary Media Library: <img width="960" height="511" alt="image" src="https://github.com/user-attachments/assets/c9ffc141-db45-4254-958d-ae7ea9cd87d9" />
+<img width="1731" height="1651" alt="image" src="https://github.com/user-attachments/assets/e2ba1b72-ed95-4db6-b76e-634dd4226beb" />
 
 
 
