@@ -1,17 +1,17 @@
 const axios = require("axios");
-const pdfParse = require("pdf-parse");
+const { PDFParse } = require("pdf-parse");
 
 async function extractPdfText(pdfUrl) {
     try {
-        // Download PDF from Cloudinary
         const response = await axios.get(pdfUrl, {
             responseType: "arraybuffer",
         });
 
-        // Extract text
-        const pdf = await pdfParse(response.data);
+        const parser = new PDFParse({ data: response.data });
+        const result = await parser.getText();
+        await parser.destroy();
 
-        return pdf.text;
+        return result.text;
 
     } catch (error) {
         console.error("PDF Extraction Error:", error.message);
@@ -19,6 +19,4 @@ async function extractPdfText(pdfUrl) {
     }
 }
 
-module.exports = {
-    extractPdfText,
-};
+module.exports = { extractPdfText };

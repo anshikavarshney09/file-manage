@@ -47,7 +47,10 @@ app.set('views', path.join(__dirname, 'views'));
 // Routes
 app.use('/', moreRouter);
 app.use('/user', userRoutes);
-
+app.use((err, req, res, next) => {
+    console.error("UPLOAD ERROR DETAILS:", err);
+    res.status(500).send(err.message || JSON.stringify(err));
+});
 // Start server
 app.listen(PORT, () => {
   console.log(`✅ Server is running on port ${PORT}`);

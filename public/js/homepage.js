@@ -27,4 +27,14 @@ document.addEventListener("DOMContentLoaded", function () {
       closePopup();
     }
   });
+  const fileInput = document.getElementById("dropzone-file");
+const fileName = document.getElementById("fileName");
+
+if (fileInput && fileName) {
+    fileInput.addEventListener("change", function () {
+        if (this.files.length > 0) {
+            fileName.textContent = this.files[0].name;
+        }
+    });
+}
 });
