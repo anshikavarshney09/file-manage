@@ -23,7 +23,20 @@ const fileSchema = new mongoose.Schema({
     resourceType: {
         type: String   // image/raw/video
     },
+    summary: {
+    type: String,
+    default: ""
+    },
 
+    keywords: {
+    type: [String],
+    default: []
+    },
+
+    documentType: {
+    type: String,
+    default: "Unknown"
+    },
     user: {
         type: mongoose.Schema.Types.ObjectId,
         ref: 'user',      // 👈 YOUR user model name (correct!)
