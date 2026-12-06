@@ -5,6 +5,7 @@ A full-stack cloud storage app where users can securely upload, view, and downlo
 Built with Node.js, Express, MongoDB Atlas, Cloudinary and Google Gemini, deployed on Render.
 
 🔗 **Live Demo:** https://file-manage-c5f4.onrender.com
+> Note: hosted on Render's free plan, so the first load may take up to a minute while the service wakes up.
 
 ---
 
