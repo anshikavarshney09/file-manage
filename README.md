@@ -24,9 +24,9 @@ Built with Node.js, Express, MongoDB Atlas, Cloudinary and Google Gemini. Deploy
 ## 🤖 How the AI Feature Works
 
 1. A user uploads a PDF. The file is stored on Cloudinary and the server receives it through Multer.
-2. The server extracts the text from the PDF. <!-- TODO: name the library you use for PDF text extraction -->
+2. The server extracts the text from the PDF. 
 3. The text is sent to the **Google Gemini API** with a prompt asking for a short summary, keywords and a document type.
-4. The response is saved with the file's metadata in MongoDB. <!-- TODO: confirm this matches your code -->
+4. The response is saved with the file's metadata in MongoDB. 
 5. The homepage shows the summary and keyword chips on each file card.
 
 The Gemini API key lives only on the server and is loaded from environment variables. It is never exposed to the browser.
@@ -45,10 +45,10 @@ The Gemini API key lives only on the server and is loaded from environment varia
 ## 📸 Screenshots
 
 | Homepage with AI | Upload Popup |
-| --- | --- |
-| ![Homepage](path/to/homepage-screenshot.png) | ![Upload popup](path/to/upload-screenshot.png) |
+|---|---|
+| <img src="https://github.com/user-attachments/assets/e2ba1b72-ed95-4db6-b76e-634dd4226beb" width="400" alt="Homepage with AI summaries and keywords"> | <img src="https://github.com/user-attachments/assets/344f87d0-6d89-4ed2-81ca-189ae6dbe39b" width="400" alt="Upload popup"> |
 
-<!-- Replace the two image paths above with the ones already in your repo. -->
+
 
 ## ⚙️ Run Locally
 
@@ -65,7 +65,7 @@ Fill in your own values in `.env` (on macOS/Linux use `cp` instead of `copy`), t
 <details>
 <summary>Environment variables</summary>
 
-<!-- TODO: make these names match your .env.example exactly. -->
+
 
 | Variable | Description |
 | --- | --- |
@@ -81,7 +81,7 @@ Fill in your own values in `.env` (on macOS/Linux use `cp` instead of `copy`), t
 
 ## 🔒 Security
 
-- Passwords are hashed and sessions use JWT. <!-- TODO: remove or edit this line if your code differs -->
+- Passwords are hashed and sessions use JWT.
 - Protected routes check the token before returning any file data.
 - Helmet sets secure HTTP headers.
 - Secrets are loaded from environment variables and never committed. `.env` is in `.gitignore`.
